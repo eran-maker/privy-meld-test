@@ -1,0 +1,1 @@
+import{Jt as e}from"./call-M4D6qHko.js";function t(t,n=`wei`){return e(t,n)}export{t};
